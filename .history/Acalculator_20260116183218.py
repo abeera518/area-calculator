@@ -1,0 +1,26 @@
+from abc import ABC, abstractmethod, 
+
+class polygon(ABC):
+    @abstractmethod
+    def area(self):
+        pass
+
+    @abstractmethod
+    def perimeter(self):
+        pass abstractmethod
+    def sides(self):
+        pass
+
+class Rectangle(polygon):
+    def __init__(self, length, width):
+        self.__length = length
+        self.width = width
+
+    def area(self):
+        return self.length * self.width
+
+    def perimeter(self):
+        return 2 * (self.length + self.width)
+
+    def sides(self):
+        return 4

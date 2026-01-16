@@ -1,0 +1,10 @@
+from abc import ABC, abstractmethod, 
+
+class polygon(ABC):
+    @abstractmethod
+    def area(self):
+        pass
+
+    @abstractmethod
+    def perimeter(self):
+        passabstractmethod
